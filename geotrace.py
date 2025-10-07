@@ -460,7 +460,7 @@ def geotrace(target_host):
         recv_icmp_sock.close()
         recv_tcp_sock.close()
 
-# Usage: sudo python3 Geotrace.py <target_hostname>
+# Usage: sudo python3 geotrace.py <target_hostname>
 def main():
     # Command line argument parsing
     parser = argparse.ArgumentParser(description="Geotrace a target host")
